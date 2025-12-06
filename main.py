@@ -69,7 +69,7 @@ def asignar_repartidor_automatico(db: Session, order: OrderORM) -> DeliveryPerso
     """
 
     # ID de Vicente Repartidor
-    DRIVER_ID = "9a6aaf5d-cff5-11f0-924e-88f4daaf341b"
+    DRIVER_ID = "99999999-aaaa-bbbb-cccc-000000000001"
 
     # 1) Buscar repartidor Vicente
     repartidor = (
